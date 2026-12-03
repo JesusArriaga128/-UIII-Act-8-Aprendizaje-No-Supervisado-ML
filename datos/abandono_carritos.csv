@@ -1,0 +1,13 @@
+Sesion_ID,Tiempo_Sitio_Min,Paginas_Vistas,Dispositivo
+S-001,1.5,2,Móvil
+S-002,2.0,3,Móvil
+S-003,1.2,2,Móvil
+S-004,1.8,3,Tablet
+S-005,18.0,25,Desktop
+S-006,22.0,30,Desktop
+S-007,20.5,28,Desktop
+S-008,19.0,26,Laptop
+S-009,7.5,10,Móvil
+S-010,8.0,11,Laptop
+S-011,7.0,9,Tablet
+S-012,8.5,12,Móvil
